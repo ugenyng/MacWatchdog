@@ -100,6 +100,10 @@ To look around with sample data, quit the app and run `open build/MacWatchdog.ap
 
 The app uses only Apple frameworks and has no third-party dependencies. The logo is in `docs/images/logo.svg`.
 
+## History
+
+MacWatchdog has been in development since August 2026. The public repository starts from a clean copy made in December 2026, so earlier commits are not here.
+
 ## License
 
 [MIT](LICENSE) © 2026 [Yevhenii Zubov](https://lucianforseti.vercel.app)
