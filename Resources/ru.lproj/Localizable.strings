@@ -1,0 +1,55 @@
+/* Status */
+"normal" = "всё спокойно";
+"busy" = "тяжеловато";
+"overloaded" = "перегрузка";
+"just started" = "только загрузился";
+
+/* Summary */
+"Load %.2f" = "Нагрузка %.2f";
+"Swap %.1f / %.0f GB" = "Swap %.1f / %.0f ГБ";
+"Uptime %@" = "Без перезагрузки %@";
+"Battery %d%%" = "Батарея %d%%";
+"%dd" = "%d д";
+"%dh" = "%d ч";
+"%dm" = "%d мин";
+
+/* Menu */
+"High usage" = "Высокая нагрузка";
+"Applications" = "Приложения";
+"No active apps" = "Нет активных приложений";
+"Background processes" = "Фоновые процессы";
+"1 process" = "1 процесс";
+"%d processes" = "Процессов: %d";
+"%d MB" = "%d МБ";
+"Quit" = "Завершить";
+"Force Quit…" = "Завершить принудительно…";
+"The Mac is hot and may slow itself down" = "Mac нагрелся и может замедлиться";
+"Swap %.0f GB: restart the Mac…" = "Swap %.0f ГБ: перезагрузить Mac…";
+"%d days without a restart" = "Дней без перезагрузки: %d";
+"Settings" = "Настройки";
+"Sound: %@" = "Звук: %@";
+"No sound" = "Без звука";
+"Graph in the menu bar" = "График в строке меню";
+"Refresh" = "Обновить";
+"Quit MacWatchdog" = "Завершить MacWatchdog";
+
+/* Alerts */
+"Your Mac is overloaded" = "Mac перегружен";
+"swap %.1f GB" = "swap %.1f ГБ";
+"Top app: %@ (%d%% CPU, %d MB)." = "Больше всех занимает %@ (%d%% CPU, %d МБ).";
+"Dismiss" = "Закрыть";
+"Quit %@" = "Завершить %@";
+"Cancel" = "Отмена";
+"Force quit %@?" = "Принудительно завершить %@?";
+"Unsaved changes in this app will be lost." = "Несохранённые изменения в этой программе будут потеряны.";
+"Force Quit" = "Завершить";
+"Stop %@?" = "Остановить %@?";
+"%@ (PID %d) is not part of an app. Stop it only if you know what it does." = "%@ (PID %d) не относится к приложению. Останавливайте, только если знаете, что это.";
+"Stop" = "Остановить";
+"Restart the Mac?" = "Перезагрузить Mac?";
+"Apps will be asked to save unsaved work." = "Программы предложат сохранить несохранённое.";
+"Restart" = "Перезагрузить";
+"The Mac could not be restarted" = "Не удалось перезагрузить Mac";
+"Use Apple menu > Restart instead." = "Используйте меню Apple > Перезагрузить.";
+"%@ could not be stopped" = "Не удалось завершить %@";
+"It may have already quit, or it belongs to another user." = "Программа могла уже закрыться или принадлежит другому пользователю.";
